@@ -32,11 +32,19 @@ Adaptación de la leyenda de Yuki-onna, recogida por Lafcadio Hearn en *Kwaidan*
 - **Hashtags:** #leyendas #terror #japon #historiasdeterror #yukionna
 - **Comentario fijado:** ¿Tú se lo habrías contado? Escribe tu país y hacemos su leyenda.
 
-## Los 10 siguientes
+## Episodio 2: Rusia, «La casa de Baba Yaga»
+
+Adaptación de «Vasilisa la Bella», cuento tradicional recogido por Aleksandr Afanásiev en el siglo XIX. Son añadidos nuestros la respuesta de la bruja sobre las manos («eran de las que preguntaron») y el final de la tierra que brilla.
+
+- **Título YouTube:** Hay una pregunta que nunca debes hacer en esta casa | Leyenda de Rusia
+- **Texto TikTok:** Le dejó preguntar lo que quisiera. Era una trampa. 🇷🇺 ¿De qué país quieres la próxima?
+- **Hashtags:** #leyendas #terror #rusia #babayaga #historiasdeterror
+- **Comentario fijado:** ¿Tú qué le habrías preguntado? Escribe tu país y hacemos su leyenda.
+
+## Los siguientes
 
 | # | País | Leyenda | Regla o gancho |
 |---|---|---|---|
-| 2 | Rusia | Baba Yaga | «Si la casa se da la vuelta, no entres» |
 | 3 | Nigeria | La muchacha que se casó con un cráneo | «Todo lo que le gustaba de él era prestado» |
 | 4 | China | La piel pintada | «Miró por la ventana y la vio quitarse la cara» |
 | 5 | Irlanda | La banshee | «Si la oyes llorar, cuenta a tu familia» |

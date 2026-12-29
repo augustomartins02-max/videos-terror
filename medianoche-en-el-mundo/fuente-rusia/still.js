@@ -1,0 +1,2 @@
+const fs=require('fs');const[,,port,from,to,fr]=process.argv;
+require('./run.js')('film.html',+port).then(async({p,close})=>{const sh=await p.evaluate(()=>SH);fs.writeFileSync('sh.json',JSON.stringify(sh));console.log(sh.length);for(let i=+from;i<Math.min(+to,sh.length);i++)for(const k of(fr||'.6').split(',')){const t=Date.now(),u=await p.evaluate(t=>frame(t),sh[i][0]+(sh[i][1]-sh[i][0])*k);fs.writeFileSync(`st/${String(i).padStart(2,'0')}_${k}.jpg`,Buffer.from(u.split(',')[1],'base64'))}await close()}).catch(e=>{console.log(e.message);process.exit(1)})

@@ -1,0 +1,3 @@
+F=loudnorm=I=-14:TP=-1.2:LRA=11
+M=$(ffmpeg -hide_banner -i mix_raw.wav -af $F:print_format=json -f null - 2>&1 | python3 -c "import sys,json;s=sys.stdin.read();d=json.loads(s[s.rindex('{'):]);print(f\"measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}:offset={d['target_offset']}\")")
+ffmpeg -v error -y -framerate 30 -i fr/%05d.jpg -i mix_raw.wav -vf hqdn3d=2:1.5:3:3 -af $F:$M:linear=true,aresample=48000 -c:v libx264 -preset fast -b:v 4600k -maxrate 9000k -bufsize 14000k -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart -shortest final.mp4; echo listo
