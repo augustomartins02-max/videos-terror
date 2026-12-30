@@ -1,0 +1,11 @@
+import {person,kimono} from './engine.js';
+const weave=c=>(x,r)=>{for(let i=0;i<512;i+=16){x.fillStyle=c;x.fillRect(i,0,3,512);x.fillRect(0,i,512,3)}};
+const flowers=(cs)=>(x,r)=>{for(let i=0;i<34;i++){const X=r()*512,Y=r()*512,s=12+12*r();x.fillStyle=cs[i%cs.length];for(let k=0;k<5;k++){x.beginPath();x.arc(X+Math.cos(k*1.257)*s*.6,Y+Math.sin(k*1.257)*s*.6,s*.5,0,7);x.fill()}x.fillStyle='#ffe9a0';x.beginPath();x.arc(X,Y,s*.28,0,7);x.fill()}};
+export const minokichi=(o={})=>person({skin:0xe3ab7c,map:kimono('#2f4d86','#e8e2d0',weave('rgba(255,255,255,.13)')),sleeve:0x2f4d86,belt:0x7a2f24,leg:0x5b4a3c,shoe:0xa8803f,hair:0x17100f,hs:'knot',...o});
+export const mosaku=(o={})=>person({skin:0xcf9a72,map:kimono('#5a5148','#cfc4aa',weave('rgba(0,0,0,.16)')),sleeve:0x5a5148,belt:0x2c2620,leg:0x3f3a36,shoe:0xa8803f,hair:0xe4e0d8,hs:'none',beard:1,f:{lines:1,browW:22},...o});
+export const onna=(o={})=>person({skin:0xf1f4fb,map:kimono('#eef4ff','#b9cdf2',flowers(['rgba(170,200,245,.35)'])),sleeve:0xeef4ff,belt:0x9db9ea,robe:0xeaf1ff,hair:0x0d0b14,hs:'long',wide:1,hideEars:1,f:{lash:1,iris:'#7fb6e8',lip:'#b3283c',browW:8},...o});
+export const yuki=(o={})=>person({skin:0xf7e9e2,map:kimono('#e4718c','#fff1f3',flowers(['#ffd9e2','#ffffff'])),sleeve:0xe4718c,belt:0xf2c14e,obi:0xf2c14e,robe:0xe4718c,hair:0x120d12,hs:'bun',wide:1,hideEars:1,f:{lash:1,iris:'#5f86ad',lip:'#c2394c',browW:8,blush:'rgba(240,120,130,.38)'},...o});
+const KC=[['#d9573f',0xd9573f],['#3f8f6b',0x3f8f6b],['#e0a93a',0xe0a93a],['#5a6fc0',0x5a6fc0],['#b45aa0',0xb45aa0],['#4fa3b8',0x4fa3b8]];
+export const kid=(i,o={})=>{const g=i%2;return person({skin:[0xe9b88e,0xf3d6c2,0xdca57b][i%3],map:kimono(KC[i%6][0],'#fff6e4'),sleeve:KC[i%6][1],belt:0x3a2c2a,leg:0x4a4038,hs:g?'bun':'kid',robe:g?KC[i%6][1]:0,scale:.50+.032*i,f:{blush:'rgba(240,110,90,.35)',lash:g},...o})};
+const VC=[[0x7c5a3c,'#7c5a3c'],[0x5a4470,'#5a4470'],[0x43624a,'#43624a']];
+export const vecina=(i,o={})=>person({skin:[0xd49a70,0xe0b08a,0xc98d62][i%3],map:kimono(VC[i%3][1],'#e6dcc6'),sleeve:VC[i%3][0],belt:0x2c2422,robe:i%3==2?0:VC[i%3][0],hair:[0x8d8780,0x3a2a22,0x1c1414][i%3],hs:i%3==2?'knot':'bun',f:{lines:i%3==0},...o});

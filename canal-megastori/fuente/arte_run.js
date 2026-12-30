@@ -1,0 +1,1 @@
+const fs=require('fs');require('./run.js')('arte.html',8190).then(async({p,close})=>{for(const n of['logo']){const u=await p.evaluate(n=>window[n](),n);fs.writeFileSync(`arte/${n}.png`,Buffer.from(u.split(',')[1],'base64'))}await close()}).catch(e=>{console.log(e.message);process.exit(1)})
